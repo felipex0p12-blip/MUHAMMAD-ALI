@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUHAMMAD ALI - O Maior de Todos</title>
+    <style>
+        /* --- Configurações Globais --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        /* --- Cabeçalho --- */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(180deg, #1a1a1a 0%, #121212 100%);
+            border-bottom: 2px solid #d4af37;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: #fff;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        header h1 span {
+            color: #d4af37; /* Dourado */
+        }
+
+        /* --- Container Principal --- */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Seções Gerais --- */
+        section {
+            background-color: #ad0000;
+            margin: 100px 0;
+            padding: 100px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            border-left: 5px solid #d4af37;
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #fff;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #d4af37;
+            font-size: 1.2rem;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: #cccccc;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* --- Grid de Mídia e Conteúdo --- */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .grid-layout {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        /* --- Imagens e Vídeos Dinâmicos --- */
+        img, video {
+            width: 100%;
+            height: auto;
+            border-radius: 60px;
+            box-shadow: 0 50px 50px rgba(0, 0, 0, 0.7);
+            border: 1px solid #333;
+            display: block;
+            margin: 15px 0;
+        }
+
+        /* --- Seção de Cartel (Cards Dinâmicos) --- */
+        .cartel-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .cartel-card {
+            background-color: #252525;
+            padding: 15px;
+            text-align: center;
+            border-radius: 6px;
+            border: 1px solid #444;
+        }
+
+        .cartel-card.total { border-top: 4px solid #fff; }
+        .cartel-card.vitorias { border-top: 4px solid #2ecc71; } /* Verde */
+        .cartel-card.derrotas { border-top: 4px solid #e74c3c; } /* Vermelho */
+        .cartel-card.empates { border-top: 4px solid #95a5a6; } /* Cinza */
+
+        .cartel-card number {
+            display: block;
+            font-size: 2rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .cartel-card label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            color: #aaa;
+            letter-spacing: 1px;
+        }
+
+        /* --- Ajuste para os blocos de lutas --- */
+        .luta-bloco {
+            background: #222;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Muhammad <span>Ali</span></h1>
+    </header>
+
+    <div class="container">
+
+        <section class="grid-layout">
+            <div>
+                <h2>Biografia</h2>
+                <p>Nascido como Cassius Marcellus Clay Jr. em Louisville, Kentucky (EUA), é amplamente considerado o maior boxeador da história dos pesos-pesados. Ele iniciou no esporte aos 12 anos e construiu uma carreira revolucionária pelo seu estilo ágil, velocidade de pés e reflexos rápidos, algo incomum para atletas da sua categoria.</p>
+                
+                <h3>🥇 Início e Carreira Amadora</h3>
+                <p><strong>Nascimento:</strong> 17 de janeiro de 1942, em Louisville, EUA.<br>
+                <strong>Ouro Olímpico:</strong> Conquistou a medalha de ouro na categoria meio-pesado nos Jogos Olímpicos de Roma, em 1960, com apenas 18 anos.<br>
+                <strong>Cartel Amador:</strong> Teve uma base sólida com cerca de 100 vitórias e apenas 5 derrotas antes de se profissionalizar.</p>
+            </div>
+            <div>
+                <img src="https://i.pinimg.com/736x/19/86/53/1986534b80900df5a70dfdc26d0b2d01.jpg" alt="Muhammad Ali em pose clássica">
+            </div>
+        </section>
+        
+
+        <section class="grid-layout">
+            <div class="media-order">
+                <img src="https://jssportsprints.com/cdn/shop/files/vintage-series-ali-boxing-poster.jpg?v=1754204171&width=1946" alt="Poster Vintage Muhammad Ali">
+            </div>
+            <div>
+                <h2>👑 Trajetória Profissional e Títulos</h2>
+                <h3>Primeiro Título Mundial</h3>
+                <p>Em 1964, aos 22 anos, chocou o mundo ao derrotar o então temido campeão Sonny Liston, conquistando os cinturões da WBA e WBC dos pesos-pesados.</p>
+                
+                <h3>Estilo Único</h3>
+                <p>Imposicionou o célebre lema <em>"voe como uma borboleta, ferroe como uma abelha"</em>, utilizando esquivas técnicas impressionantes e provocações psicológicas contra os adversários.</p>
+                
+                <h3>Tricampeão do Mundo</h3>
+                <p>Tornou-se o primeiro boxeador a conquistar o campeonato mundial dos pesos-pesados por três vezes distintas ao longo da sua lendária carreira.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>📊 Cartel Profissional</h2>
+            <div class="cartel-container">
+                <div class="cartel-card total">
+                    <number>61</number>
+                    <label>Total de Lutas</label>
+                </div>
+                <div class="cartel-card vitorias">
+                    <number>56</number>
+                    <label>Vitórias (37 KO)</label>
+                </div>
+                <div class="cartel-card derrotas">
+                    <number>5</number>
+                    <label>Derrotas</label>
+                </div>
+                <div class="cartel-card empates">
+                    <number>0</number>
+                    <label>Empates</label>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🎬 Melhores Momentos</h2>
+            <p>Assista e relembre os confrontos que pararam o planeta e definiram a era de ouro do boxe mundial.</p>
+            
+            <div class="luta-bloco">
+                <h3>🥊 A Luta do Século (1971)</h3>
+                <p>Enfrentou Joe Frazier no Madison Square Garden na primeira de uma trilogia histórica de combates intensos.</p>
+                <video controls>
+                    <source src="LUTA 1.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+            </div>
+
+            <div class="luta-bloco">
+                <h3>🌍 O Rugido na Selva (1974)</h3>
+                <p>Recuperou o título mundial ao nocautear o então invicto George Foreman no Zaire, utilizando a icônica tática de desgaste nas cordas (<em>rope-a-dope</em>).</p>
+            </div>
+
+            <div class="luta-bloco">
+                <h3>🇵🇭 Thrilla in Manila (1975)</h3>
+                <p>Venceu o terceiro e decisivo confronto contra Joe Frazier nas Filipinas por nocaute técnico em uma das lutas mais brutais da história.</p>
+                <video controls>
+                    <source src="boxe.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+            </div>
+             <section class="grid-layout">
+            <div>
+                <h1>VIDEO COMPLEMENTAR:
+                     <video controls>
+                <source src="boxe.mp4" type="video/mp4"> 
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+            </div>
+            <div>
+            </div>
+        </section>
+        </section>
+
+    </div>
+
+</body>
+</html>
